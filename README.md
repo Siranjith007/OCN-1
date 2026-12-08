@@ -94,15 +94,7 @@ This \(a\) is for **950nm wavelength**.
 
 ## TABULATION
 
-### Propagation Loss
-| Fiber Length | Input Amplitude (V) | Output Amplitude (V) |
-|--------------|----------------------|-----------------------|
-|              |                      |                       |
-
-### Bending Loss
-| Bending Diameter | Input Amplitude (V) | Output Amplitude (V) |
-|------------------|----------------------|-----------------------|
-|                  |                      |                       |
+<img width="947" height="1280" alt="WhatsApp Image 2026-12-08 at 10 08 51 AM" src="https://github.com/user-attachments/assets/3d12ce51-8ed5-4ed7-a339-96620a26f0bc" />
 
 ---
 
