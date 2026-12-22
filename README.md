@@ -94,7 +94,9 @@ This \(a\) is for **950nm wavelength**.
 
 ## TABULATION
 
-<img width="947" height="1280" alt="WhatsApp Image 2026-12-08 at 10 08 51 AM" src="https://github.com/user-attachments/assets/3d12ce51-8ed5-4ed7-a339-96620a26f0bc" />
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/9337615c-9959-4af9-822c-ef6ebd7b123a" />
+<img width="933" height="1600" alt="image" src="https://github.com/user-attachments/assets/be280795-e0bc-4dd7-a679-ee6c60f7a1a4" />
+
 
 ---
 
